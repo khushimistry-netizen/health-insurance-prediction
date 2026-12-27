@@ -1,0 +1,5 @@
+Model,MAE,MSE,RMSE,R2 Score,Best Parameters
+Linear Regression,746.2789040874152,878327.6836550677,937.1913804848334,0.9496513999251214,{}
+KNN Regressor,780.702995395213,970437.8328815039,985.1080310714677,0.9443713465321322,"{'model__n_neighbors': 9, 'model__p': 1, 'model__weights': 'distance'}"
+Random Forest,710.3258150885662,802999.9456474404,896.1026423615994,0.953969430912951,"{'model__max_depth': 10, 'model__min_samples_split': 5, 'model__n_estimators': 200}"
+Gradient Boosting,688.3900229535053,755568.3519053713,869.2343480934076,0.956688364163803,"{'model__learning_rate': 0.1, 'model__max_depth': 2, 'model__n_estimators': 200}"
